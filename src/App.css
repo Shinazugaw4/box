@@ -1,9 +1,18 @@
-body {
+/* ===== CSS RESET ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
   margin: 0;
   padding: 0;
-  font-family: "Times New Roman", Times, serif;
 }
 
+body {
+  font-family: "Times New Roman", Times, serif;
+  min-height: 100vh;
+}
+
+/* ===== APP STYLES ===== */
 .app {
   text-align: center;
   margin-top: 40px;
@@ -21,8 +30,8 @@ body {
 }
 
 .box {
-  width: 250px;
-  height: 250px;
+  width: 200px;
+  height: 200px;
   background-color: #ffc0cb;
   border: 3px solid black;
 
